@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Skill Gap Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🧠 Skill Gap Analyzer</h1>
+    <p>Select your target role and skills you know</p>
+
+    <!-- ROLE SELECT -->
+    <select id="role">
+        <option value="frontend">Frontend Developer</option>
+        <option value="backend">Backend Developer</option>
+        <option value="data">Data Analyst</option>
+    </select>
+
+    <br><br>
+
+    <!-- SKILLS -->
+    <h3>Select Your Skills</h3>
+
+    <div class="skills">
+        <label><input type="checkbox" value="HTML"> HTML</label>
+        <label><input type="checkbox" value="CSS"> CSS</label>
+        <label><input type="checkbox" value="JavaScript"> JavaScript</label>
+        <label><input type="checkbox" value="React"> React</label>
+        <label><input type="checkbox" value="Node"> Node.js</label>
+        <label><input type="checkbox" value="SQL"> SQL</label>
+        <label><input type="checkbox" value="Python"> Python</label>
+    </div>
+
+    <br>
+
+    <button onclick="analyzeSkills()">Analyze Skills</button>
+
+    <hr>
+
+    <h2>📊 Result</h2>
+    <div id="output"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
